@@ -1,0 +1,9 @@
+Package: com.audiosession.fix
+Name: AudioSessionFix
+Version: 1.4.0
+Architecture: iphoneos-arm
+Description: Audio session helper
+Maintainer: local
+Author: local
+Section: Tweaks
+Depends: mobilesubstrate

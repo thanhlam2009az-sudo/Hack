@@ -1,0 +1,12 @@
+{
+    Filter = {
+        Bundles = (
+            "com.dts.freefireth",
+            "com.dts.freefiremax",
+            "com.garena.game.kgvn",
+            "com.garena.game.ffvn",
+            "com.garena.game.ffsea",
+            "com.garena.game.ff"
+        );
+    };
+}
